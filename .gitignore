@@ -1,0 +1,12 @@
+# Data files (large - don't upload)
+data/historical_data.csv
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# System files
+.DS_Store
+Thumbs.db
